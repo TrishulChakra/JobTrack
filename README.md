@@ -159,7 +159,6 @@ Watch the JobTrack application demonstration:
 
 [▶ Watch JobTrack Demo on YouTube](https://youtu.be/RewfZJhevDo)
 
-## CodeZero AI IDE Usage
 
 ## CodeZero AI IDE Usage
 
