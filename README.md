@@ -153,6 +153,12 @@ The automated tests cover required-field validation, partial updates, and invali
 ### Add Application
 ![Add Application Form](screenshots/add-application.png)
 
+## Demo Video
+
+Watch the JobTrack application demonstration:
+
+[▶ Watch JobTrack Demo on YouTube](https://youtu.be/RewfZJhevDo)
+
 ## CodeZero AI IDE Usage
 
 ## CodeZero AI IDE Usage
