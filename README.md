@@ -155,12 +155,17 @@ The automated tests cover required-field validation, partial updates, and invali
 
 ## CodeZero AI IDE Usage
 
+## CodeZero AI IDE Usage
+
 The following activities were performed using CodeZero AI IDE during development:
 
-1. Requested a proposed project architecture for the JobTrack MERN application. The proposal suggested separating frontend features and backend routes, controllers, services, models, middleware, validators, and tests.
-2. Requested an analysis of the frontend client folder. CodeZero could not verify the repository tree in its accessible workspace, so it provided a suggested Vite + React structure instead. This suggestion was reviewed against the project structure.
+1. **Project Architecture:** Requested a proposed architecture for the JobTrack MERN application. CodeZero suggested separating frontend features and backend routes, controllers, services, models, middleware, validators, and tests.
 
-AI-generated suggestions were treated as guidance and checked during implementation.
+2. **Frontend Structure:** Requested an analysis of the frontend client folder. CodeZero could not verify the repository tree in its accessible workspace, so it provided a suggested Vite + React structure instead. This suggestion was reviewed against the actual project.
+
+3. **Backend Validation and Testing:** Requested a review of the backend application validation middleware and Jest/Supertest tests. CodeZero could not access the JobTrack repository files, so it did not complete the review or modify any code.
+
+AI-generated suggestions were treated as guidance and checked during implementation. All implementation and testing results were verified independently.
 
 ## Future Improvements
 
